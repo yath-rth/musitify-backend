@@ -2,17 +2,21 @@ package org.yatharth.musitify.data.entity;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
 import lombok.NoArgsConstructor;
 
 @Entity
 @Table(name = "Songs")
 @NoArgsConstructor
 @AllArgsConstructor
+@Builder
+@Data
 public class Song {
     @Id()
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
+    private String id;
     private String title;
-//    private String url; Add this once u start storing the url in the frontend
+    private String artist;
+    private String url;
     private Long added_on;
 }

@@ -2,6 +2,7 @@ package org.yatharth.musitify.data.entity;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
+import lombok.Data;
 import lombok.Generated;
 import lombok.NoArgsConstructor;
 
@@ -9,9 +10,9 @@ import lombok.NoArgsConstructor;
 @Table(name = "Playlists")
 @NoArgsConstructor
 @AllArgsConstructor
+@Data
 public class Playlist {
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private String id;
     private String user_id;
     private String playlistName;
