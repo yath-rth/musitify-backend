@@ -13,7 +13,7 @@ import lombok.NoArgsConstructor;
 @Builder
 @Data
 public class Song {
-    @Id()
+    @Id
     private String id;
     private String title;
     private String artist;

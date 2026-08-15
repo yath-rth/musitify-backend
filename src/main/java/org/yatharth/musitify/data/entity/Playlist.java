@@ -1,13 +1,11 @@
 package org.yatharth.musitify.data.entity;
 
 import jakarta.persistence.*;
-import lombok.AllArgsConstructor;
-import lombok.Data;
-import lombok.Generated;
-import lombok.NoArgsConstructor;
+import lombok.*;
 
 @Entity
 @Table(name = "Playlists")
+@Builder
 @NoArgsConstructor
 @AllArgsConstructor
 @Data
@@ -15,6 +13,6 @@ public class Playlist {
     @Id
     private String id;
     private String user_id;
-    private String playlistName;
+    private String playlist_name;
     private long created_on;
 }
