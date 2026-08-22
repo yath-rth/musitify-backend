@@ -1,13 +1,9 @@
 package org.yatharth.musitify.controller;
 
 import lombok.AllArgsConstructor;
-import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
-import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.RequestBody;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RestController;
-import org.yatharth.musitify.model.SyncLibraryPayload;
+import org.springframework.web.bind.annotation.*;
+import org.yatharth.musitify.model.payload.SyncLibraryPayload;
 import org.yatharth.musitify.service.SyncService;
 
 @RestController
@@ -17,10 +13,30 @@ public class SyncController {
 
     private SyncService syncService;
 
+    /**
+     * API call to sync the entire user library
+     * Only called on account creation, if user used app offline before registering
+     * @param payload - the entire user library
+     * @return a lot of things
+     */
     @PostMapping("/bootstrap")
     public ResponseEntity<?> SyncBootStrap(@RequestBody SyncLibraryPayload payload) {
-        syncService.syncLibrary(payload);
+        String user_id = "Yatharth";
+        syncService.syncLibrary(payload, user_id);
+
         return ResponseEntity.ok("Sync BootStrap Success");
+    }
+
+
+    /**
+     * API call to fetch existing library on the server
+     * Only on log in for an existing account
+     * @return library stored on the server
+     */
+    @GetMapping()
+    public ResponseEntity<?> FetchLibrary(){
+        String user_id = "Yatharth";
+        return syncService.fetchLibrary(user_id);
     }
 
 }

@@ -1,5 +1,6 @@
 package org.yatharth.musitify.data.entity;
 
+import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
@@ -14,7 +15,8 @@ import lombok.NoArgsConstructor;
 @Data
 public class User {
     @Id
-    private String user_id;
+    @Column(name = "user_id")
+    private String userId;
     private String username;
     private String email;
     private String password;

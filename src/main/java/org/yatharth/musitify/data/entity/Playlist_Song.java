@@ -24,7 +24,15 @@ public class Playlist_Song {
     @Id
     @GeneratedValue(strategy = jakarta.persistence.GenerationType.IDENTITY)
     private Long id;
-    private String playlist_id;
-    private String song_id;
-    private long added_on;
+
+    @Column(name = "playlist_id")
+    private String playlistId;
+
+    @Column(name = "song_id")
+    private String songId;
+
+    private int position;
+
+    @Column(name = "added_on")
+    private long addedOn;
 }

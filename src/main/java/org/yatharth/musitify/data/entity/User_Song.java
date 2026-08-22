@@ -23,7 +23,12 @@ public class User_Song {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int id;
-    private String song_id;
-    private String user_id;
-    private long added_on;
+    @Column(name = "song_id")
+    private String songId;
+
+    @Column(name = "user_id")
+    private String userId;
+
+    @Column(name = "added_on")
+    private long addedOn;
 }

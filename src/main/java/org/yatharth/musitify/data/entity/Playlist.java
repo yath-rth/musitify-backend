@@ -12,7 +12,13 @@ import lombok.*;
 public class Playlist {
     @Id
     private String id;
-    private String user_id;
-    private String playlist_name;
-    private long created_on;
+
+    @Column(name = "user_id")
+    private String userId;
+
+    @Column(name = "playlist_name")
+    private String playlistName;
+
+    @Column(name = "created_on")
+    private long createdOn;
 }

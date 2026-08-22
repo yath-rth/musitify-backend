@@ -8,11 +8,11 @@ import java.util.regex.Pattern;
 public class SongNormalizer {
 
     private static final List<Pattern> COSMETIC_NOISE = List.of(
-            Pattern.compile("\\(official.*?\\)|\\[official.*?\\]", Pattern.CASE_INSENSITIVE),
-            Pattern.compile("\\(lyric.*?\\)|\\[lyric.*?\\]", Pattern.CASE_INSENSITIVE),
-            Pattern.compile("\\(audio\\)|\\[audio\\]", Pattern.CASE_INSENSITIVE),
-            Pattern.compile("\\(hd\\)|\\[hd\\]|\\(hq\\)|\\[hq\\]", Pattern.CASE_INSENSITIVE),
-            Pattern.compile("\\(explicit\\)|\\[explicit\\]", Pattern.CASE_INSENSITIVE) // explicit tag ≠ different song
+            Pattern.compile("\\(official.*?\\)|\\[official.*?]", Pattern.CASE_INSENSITIVE),
+            Pattern.compile("\\(lyric.*?\\)|\\[lyric.*?]", Pattern.CASE_INSENSITIVE),
+            Pattern.compile("\\(audio\\)|\\[audio]", Pattern.CASE_INSENSITIVE),
+            Pattern.compile("\\(hd\\)|\\[hd]|\\(hq\\)|\\[hq]", Pattern.CASE_INSENSITIVE),
+            Pattern.compile("\\(explicit\\)|\\[explicit]", Pattern.CASE_INSENSITIVE) // explicit tag ≠ different song
     );
 
     private static final Pattern VERSION_MARKER = Pattern.compile(

@@ -18,5 +18,6 @@ public class Song {
     private String title;
     private String artist;
     private String url;
-    private Long added_on;
+    @Column(name = "added_on")
+    private Long addedOn;
 }
