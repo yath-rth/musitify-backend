@@ -1,10 +1,15 @@
 package org.yatharth.musitify.data.entity;
 
 import jakarta.persistence.*;
-import lombok.*;
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
 
 @Entity
-@Table(name = "Playlists")
+@Table(name = "Playlists", uniqueConstraints = {
+        @UniqueConstraint(name = "uq_user_playlist", columnNames = {"user_id", "playlist_name"})
+})
 @Builder
 @NoArgsConstructor
 @AllArgsConstructor

@@ -14,7 +14,7 @@ public class SyncController {
     private SyncService syncService;
 
     /**
-     * API call to sync the entire user library
+     * API call to sync the entire user libraryīīī
      * Only called on account creation, if user used app offline before registering
      * @param payload - the entire user library
      * @return a lot of things
