@@ -12,7 +12,7 @@ import org.yatharth.musitify.data.entity.ActionType;
 @Builder
 public class MUserAction {
     private int localId;
-    private String uuid;
+    private String actionUuid;
     private ActionType type;
     private String songUuid;
     private String playlistUuid;

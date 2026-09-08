@@ -11,4 +11,5 @@ public interface PlaylistSongRepository extends JpaRepository<Playlist_Song, Lon
 
     List<Playlist_Song> getPlaylistSongsByPlaylistIdIsIn(List<String> playlistIds);
 
+    Playlist_Song getPlaylist_SongBySongIdAndPlaylistId(String songId, String playlistId);
 }

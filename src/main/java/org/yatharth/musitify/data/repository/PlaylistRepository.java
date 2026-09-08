@@ -10,5 +10,8 @@ import java.util.List;
 public interface PlaylistRepository extends JpaRepository<Playlist, Long> {
 
     List<Playlist> getPlaylistsByUserId(String user_id);
+    
+    Playlist findPlaylistByPlaylistNameAndUserId(String playlistName, String userId);
 
+    Playlist findPlaylistByIdAndUserId(String playlistUuid, String userId);
 }

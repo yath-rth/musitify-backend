@@ -10,4 +10,6 @@ import java.util.List;
 public interface UserSongRepository extends JpaRepository<User_Song, Long> {
 
     List<User_Song> findAllByUserId(String userId);
+
+    User_Song findUser_SongByUserIdAndSongId(String userId, String songId);
 }
