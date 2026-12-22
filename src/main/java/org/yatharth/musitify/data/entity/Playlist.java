@@ -26,4 +26,9 @@ public class Playlist {
 
     @Column(name = "created_on")
     private long createdOn;
+
+    @Column(name = "last_modified")
+    private long lastModified;
+
+    private boolean deleted;
 }

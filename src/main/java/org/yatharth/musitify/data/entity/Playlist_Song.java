@@ -35,4 +35,9 @@ public class Playlist_Song {
 
     @Column(name = "added_on")
     private long addedOn;
+
+    @Column(name = "last_modified")
+    private long lastModified;
+
+    private boolean deleted;
 }

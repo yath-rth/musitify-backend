@@ -12,4 +12,6 @@ public interface SongRepository extends JpaRepository<Song, Long> {
     List<Song> getSongsByIdIn(List<String> ids);
 
     Song findSongById(String id);
+
+    Song findSongByUrl(String url);
 }
