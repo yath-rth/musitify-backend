@@ -241,6 +241,8 @@ Pulls every action recorded after the given cursor, from **all devices including
 
 ```bash
 docker compose up -d     # Postgres on host port 5656
-./gradlew bootRun        # Windows: gradlew.bat bootRun
+go run ./cmd/musitify
 ```
-Server listens on `0.0.0.0:8080`.
+Server listens on `0.0.0.0:8080` (override with the `ADDR` env var).
+
+> ⚠️ The backend is being rewritten in Go. The endpoints above describe the intended contract and are not implemented in the Go server yet.
